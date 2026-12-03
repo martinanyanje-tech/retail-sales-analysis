@@ -1,0 +1,12 @@
+TransactionCategory,MatchStatus,MatchedPairs,MatchedRevenue
+Delivery Charges,Eligible - Identified Customer & Earlier Sale,2,65.0
+Delivery Charges,Review - Missing CustomerID,1,15.0
+Manual Transactions,Eligible - Identified Customer & Earlier Sale,27,13735.640000000001
+Manual Transactions,Review - Missing CustomerID,4,3792.0099999999998
+Marketplace Fees,Review - Missing CustomerID,2,13761.09
+Merchandise - Provisional,Eligible - Identified Customer & Earlier Sale,2695,385349.14
+Merchandise - Provisional,Review - Missing CustomerID,117,3616.91
+Merchandise - Provisional,Review - Same Timestamp,3,30.599999999999998
+Packing Charges,Eligible - Identified Customer & Earlier Sale,2,15.0
+Postage,Eligible - Identified Customer & Earlier Sale,16,682.0
+Postage,Review - Missing CustomerID,1,3.95

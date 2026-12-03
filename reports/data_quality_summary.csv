@@ -1,0 +1,13 @@
+Metric,Value
+Original rows,541909
+Rows after duplicate removal,536641
+Exact duplicates removed,5268
+Missing descriptions,1454
+Missing customer IDs,135037
+Missing invoice dates,0
+Cancelled invoices,9251
+Negative quantity records,10587
+Non-positive quantity records,10587
+Non-positive unit price records,2512
+Valid sales transactions,524878
+Countries represented,38

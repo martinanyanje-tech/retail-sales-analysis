@@ -1,0 +1,32 @@
+RETAIL SALES ANALYSIS - BUSINESS FINDINGS
+=================================================================
+
+1. OVERALL PERFORMANCE
+Total valid sales revenue: £10,642,110.80
+Unique invoices: 19,960
+Units sold: 5,572,420
+
+2. MONTHLY PERFORMANCE
+Highest revenue month: November 2011
+Revenue: £1,503,866.78
+
+3. PRODUCT PERFORMANCE
+Highest revenue product: DOTCOM POSTAGE
+Revenue: £206,248.77
+
+4. COUNTRY PERFORMANCE
+Leading country: United Kingdom
+Revenue: £9,001,744.09
+Revenue contribution: 84.59%
+
+5. CUSTOMER PERFORMANCE
+Identified customers analysed: 4,338
+Highest revenue customer ID: 14646
+Customer revenue: £280,206.02
+
+6. PURCHASING PATTERNS
+Highest revenue weekday: Thursday
+Peak invoice activity hour: 12:00
+
+=================================================================
+Interpretation: These are descriptive findings. They identify observed patterns, not necessarily causal relationships.

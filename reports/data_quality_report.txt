@@ -1,0 +1,43 @@
+RETAIL SALES ANALYSIS
+DATA QUALITY ASSESSMENT
+=======================================================
+
+Original rows: 541,909
+Rows after duplicate removal: 536,641
+Exact duplicates removed: 5,268
+Missing descriptions: 1,454
+Missing customer IDs: 135,037
+Missing invoice dates: 0
+Cancelled invoices: 9,251
+Negative quantity records: 10,587
+Non-positive quantity records: 10,587
+Non-positive unit price records: 2,512
+Valid sales transactions: 524,878
+Countries represented: 38
+
+MISSING VALUES BY COLUMN
+-------------------------------------------------------
+               Column  Missing Values  Missing Percentage
+            InvoiceNo               0                0.00
+            StockCode               0                0.00
+          Description            1454                0.27
+             Quantity               0                0.00
+          InvoiceDate               0                0.00
+            UnitPrice               0                0.00
+           CustomerID          135037               25.16
+              Country               0                0.00
+          IsCancelled               0                0.00
+             IsReturn               0                0.00
+   HasInvalidQuantity               0                0.00
+  HasInvalidUnitPrice               0                0.00
+HasMissingDescription               0                0.00
+              Revenue               0                0.00
+          IsValidSale               0                0.00
+
+TRANSACTION VALIDATION
+-------------------------------------------------------
+Valid sales records: 524,878
+Cancelled records: 9,251
+Return records: 10,587
+
+Note: All non-duplicate records are retained. Transaction flags allow different analyses to apply appropriate inclusion criteria.

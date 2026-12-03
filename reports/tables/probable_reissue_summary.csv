@@ -1,0 +1,3 @@
+CandidateEvidence,CandidateSaleLines,UniqueCancellationLines,CancellationValue,ReplacementValue,ValueDifference
+"Exact Product, Customer, Quantity & Price",406,309,7735.66,7735.66,0.0
+"Same Product, Customer & Quantity; Price Changed",54,40,1770.3,1751.83,-18.470000000000027

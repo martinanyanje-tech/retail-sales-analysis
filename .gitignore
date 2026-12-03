@@ -1,0 +1,24 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Original source data
+raw/*
+
+# Large generated transaction datasets
+data/*.csv
+
+# Keep otherwise-empty folders
+!raw/.gitkeep
+!data/.gitkeep
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

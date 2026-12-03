@@ -1,0 +1,11 @@
+Diagnosis,CandidateTiming,Records,Value
+"Exact product, customer, quantity and price",Candidates before and after cancellation,1,15.0
+"Exact product, customer, quantity and price",Only later sale candidates exist,13,101.82
+No matching product found in positive sales,No candidate found,16,210.47
+Same product and customer; price may differ,Candidates before and after cancellation,7,91.73
+"Same product, customer and price; quantity differs",Candidates before and after cancellation,8,189.1
+"Same product, customer and price; quantity differs",Earlier sale candidate exists,3,18.35
+"Same product, customer and price; quantity differs",Only later sale candidates exist,13,117.54
+Same product; customer may differ,Candidates before and after cancellation,5670,84317.14
+Same product; customer may differ,Earlier sale candidate exists,73,764.45
+Same product; customer may differ,Only later sale candidates exist,46,1048.91
