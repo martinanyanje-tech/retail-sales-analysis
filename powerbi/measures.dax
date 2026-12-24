@@ -1,0 +1,10 @@
+// Import sales_invoice.csv as Sales. Set Month to Date and ValidRevenue and Units to decimal/whole number.
+// Each definition below is a separate measure in Power BI Desktop.
+Valid transaction revenue = SUM(Sales[ValidRevenue])
+Provisional merchandise revenue =
+    CALCULATE([Valid transaction revenue], Sales[TransactionCategory] = "Merchandise - Provisional")
+Other valid revenue = [Valid transaction revenue] - [Provisional merchandise revenue]
+Unique invoices = DISTINCTCOUNT(Sales[InvoiceNo])
+Units = SUM(Sales[Units])
+Average order value = DIVIDE([Valid transaction revenue], [Unique invoices])
+Weighted unit price = DIVIDE([Valid transaction revenue], [Units])
