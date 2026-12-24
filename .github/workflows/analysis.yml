@@ -1,5 +1,5 @@
 name: Analysis checks
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   checks:
     runs-on: ubuntu-latest
@@ -11,3 +11,6 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m compileall -q .
       - run: python -m unittest discover -s tests -v
+      - run: python fetch_uci.py
+      - run: python run_pipeline.py --input "data/Online Retail.xlsx"
+      - run: python sql/run_sql.py

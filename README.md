@@ -13,7 +13,7 @@ Revenue follows the IsValidSale flag and includes operational categories. It is 
 1. Install Python 3.12 and create a virtual environment.
 2. Install dependencies with `python -m pip install -r requirements.txt`.
 3. Obtain the UCI Online Retail dataset from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail). The source file is not included here.
-4. Run `python run_pipeline.py --input path/to/Online Retail.xlsx` or supply a CSV with the original column names.
+4. Run `python fetch_uci.py` to download the source, then `python run_pipeline.py --input "data/Online Retail.xlsx"`. Alternatively supply your own copy of the UCI CSV or XLSX.
 5. Run `python sql/run_sql.py` for the SQL breakdown.
 6. Run `python -m unittest discover -s tests -v` for the dashboard calculation checks.
 

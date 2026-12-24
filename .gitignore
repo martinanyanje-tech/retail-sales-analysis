@@ -11,3 +11,4 @@ data/*.csv
 powerbi/exports/
 !raw/.gitkeep
 !data/.gitkeep
+data/*.xlsx
