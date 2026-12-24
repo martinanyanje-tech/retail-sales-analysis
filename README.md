@@ -42,3 +42,7 @@ Read the [comprehensive report](reports/comprehensive_analytical_report.md) and 
 Martin Mwashi Anyanje · BSc Applied Statistics with IT, Maseno University
  
 Dataset credit: Daqing Chen, Online Retail (2015), [DOI](https://doi.org/10.24432/C5BW33), CC BY 4.0.
+
+## Interactive dashboard
+
+After running the pipeline, install the optional dashboard dependencies with `python -m pip install -r requirements-dashboard.txt` and start `streamlit run dashboard_app.py`. The four views use the generated exports and historical report tables. The Power BI report remains available separately.
