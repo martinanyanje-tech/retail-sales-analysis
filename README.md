@@ -2,6 +2,8 @@
 
 Business intelligence and transaction integrity analysis of the UCI Online Retail dataset, covering 1 December 2010 to 9 December 2011.
 
+Start with the [executive decision report](reports/executive_decision_report.md) for business questions, metric definitions, sensitivity results and proposed actions. The [calculation output](reports/tables/executive_sensitivity.json) can be regenerated with `python executive_analysis.py` after the pipeline prepares the data.
+
 ## Executive findings
 
 The published analysis reports £10,642,110.80 in valid transaction revenue across 19,960 invoices. Provisional merchandise contributes £10,245,830.99. The UK accounts for 84.59% of valid transaction revenue. November 2011 was the strongest complete month. December is partial.

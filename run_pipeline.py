@@ -9,7 +9,7 @@ CORE = ["clean_data.py", "classify_transactions.py", "exploratory_analysis.py",
         "validate_reversals.py", "inspect_unmatched_merchandise.py",
         "diagnose_unmatched_merchandise.py", "investigate_probable_reissues.py",
         "build_reissue_review.py", "build_reissue_evidence_register.py",
-        "build_analytical_report.py", "export_dashboard.py"]
+        "build_analytical_report.py", "executive_analysis.py", "export_dashboard.py"]
 
 
 def main():
