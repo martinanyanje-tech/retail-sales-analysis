@@ -1,0 +1,45 @@
+{
+  "valid_revenue_gbp": 10642110.8,
+  "merchandise_revenue_gbp": 10245830.99,
+  "operational_revenue_gbp": 396279.81,
+  "known_customer_revenue_gbp": 8887208.89,
+  "unknown_customer_revenue_gbp": 1754901.91,
+  "known_customer_revenue_share_pct": 83.51,
+  "median_invoice_gbp": 303.3,
+  "invoice_p90_gbp": 938.39,
+  "weighted_unit_price_gbp": 1.91,
+  "revenue_before_dedup_gbp": 10666684.54,
+  "duplicate_revenue_difference_gbp": 24573.74,
+  "october_november_2011": {
+    "october_revenue_gbp": 1151263.73,
+    "november_revenue_gbp": 1503866.78,
+    "october_invoices": 2040,
+    "november_invoices": 2769,
+    "october_aov_gbp": 564.34,
+    "november_aov_gbp": 543.11,
+    "volume_effect_gbp": 411407.48,
+    "aov_effect_gbp": -58804.43
+  },
+  "matching_sensitivity": [
+    {
+      "window_days": 1,
+      "pairs": 657,
+      "value_gbp": 305413.48
+    },
+    {
+      "window_days": 7,
+      "pairs": 1245,
+      "value_gbp": 332695.32
+    },
+    {
+      "window_days": 30,
+      "pairs": 2119,
+      "value_gbp": 358573.88
+    },
+    {
+      "window_days": null,
+      "pairs": 2742,
+      "value_gbp": 399846.78
+    }
+  ]
+}
